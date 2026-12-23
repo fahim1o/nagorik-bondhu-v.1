@@ -258,35 +258,35 @@
             <div>
               <label data-i18n="compDistrictLabel" class="block text-xs font-bold text-slate-600 dark:text-slate-400 mb-1">জেলা</label>
               <select id="compDistrict" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm">
-                <option value="ঢাকা">ঢাকা</option>
-                <option value="চট্টগ্রাম">চট্টগ্রাম</option>
-                <option value="রাজশাহী">রাজশাহী</option>
-                <option value="খুলনা">খুলনা</option>
-                <option value="সিলেট">সিলেট</option>
-                <option value="বরিশাল">বরিশাল</option>
-                <option value="রংপুর">রংপুর</option>
-                <option value="ময়মনসিংহ">ময়মনসিংহ</option>
+                <option value="ঢাকা" data-i18n="distDhaka">ঢাকা</option>
+                <option value="চট্টগ্রাম" data-i18n="distChattogram">চট্টগ্রাম</option>
+                <option value="রাজশাহী" data-i18n="distRajshahi">রাজশাহী</option>
+                <option value="খুলনা" data-i18n="distKhulna">খুলনা</option>
+                <option value="সিলেট" data-i18n="distSylhet">সিলেট</option>
+                <option value="বরিশাল" data-i18n="distBarishal">বরিশাল</option>
+                <option value="রংপুর" data-i18n="distRangpur">রংপুর</option>
+                <option value="ময়মনসিংহ" data-i18n="distMymensingh">ময়মনসিংহ</option>
               </select>
             </div>
             <div>
               <label data-i18n="compCategoryLabel" class="block text-xs font-bold text-slate-600 dark:text-slate-400 mb-1">সমস্যার ধরন</label>
               <select id="compCategory" onchange="Services.analyzeComplaintEmergency()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm">
-                <option value="road">ভাঙা রাস্তা / সড়ক</option>
-                <option value="water">জলাবদ্ধতা / ড্রেনেজ / ওয়াসা</option>
-                <option value="waste">বর্জ্য ও মশক নিধন</option>
-                <option value="consumer">ভোক্তা অধিকার / অতিরিক্ত দাম</option>
-                <option value="corruption">ঘুষ / দুর্নীতি (দুদক ১০৬)</option>
+                <option value="road" data-i18n="catRoad">ভাঙা রাস্তা / সড়ক</option>
+                <option value="water" data-i18n="catWater">জলাবদ্ধতা / ড্রেনেজ / ওয়াসা</option>
+                <option value="waste" data-i18n="catWaste">বর্জ্য ও মশক নিধন</option>
+                <option value="consumer" data-i18n="catConsumer">ভোক্তা অধিকার / অতিরিক্ত দাম</option>
+                <option value="corruption" data-i18n="catCorruption">ঘুষ / দুর্নীতি (দুদক ১০৬)</option>
               </select>
             </div>
           </div>
           <div>
             <label data-i18n="compAreaLabel" class="block text-xs font-bold text-slate-600 dark:text-slate-400 mb-1">এলাকা / ওয়ার্ড / সড়ক</label>
-            <input id="compArea" type="text" placeholder="যেমন: মিরপুর-১০, ওয়ার্ড ০৩" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm" />
+            <input id="compArea" type="text" data-i18n-placeholder="compAreaPlaceholder" placeholder="যেমন: মিরপুর-১০, ওয়ার্ড ০৩" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm" />
             <p id="errCompArea" class="hidden text-xs text-civic-crimson font-semibold mt-1"></p>
           </div>
           <div>
             <label data-i18n="compDescLabel" class="block text-xs font-bold text-slate-600 dark:text-slate-400 mb-1">সমস্যার বিস্তারিত বিবরণ</label>
-            <textarea id="compDesc" rows="3" oninput="Services.analyzeComplaintEmergency()" placeholder="সমস্যাটি কোথায় এবং কতদিন ধরে চলছে তা সংক্ষেপে লিখুন..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm"></textarea>
+            <textarea id="compDesc" rows="3" oninput="Services.analyzeComplaintEmergency()" data-i18n-placeholder="compDescPlaceholder" placeholder="সমস্যাটি কোথায় এবং কতদিন ধরে চলছে তা সংক্ষেপে লিখুন..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm"></textarea>
             <p id="errCompDesc" class="hidden text-xs text-civic-crimson font-semibold mt-1"></p>
           </div>
 
@@ -321,8 +321,8 @@
             <textarea id="compDraftText" rows="7" class="w-full p-3.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm leading-relaxed"></textarea>
             <div class="flex flex-wrap gap-2">
               <button onclick="Services.saveComplaint()" data-i18n="compSubmitBtn" class="px-4 py-2 rounded-xl bg-civic-primary text-white text-xs sm:text-sm font-bold hover:bg-civic-dark">দাখিল ও ট্র্যাক করুন (+৩০ পয়েন্ট)</button>
-              <button onclick="Services.downloadText('complaint.txt', document.getElementById('compDraftText').value)" class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold">ডাউনলোড</button>
-              <button onclick="Services.printText(document.getElementById('compDraftText').value)" class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold">প্রিন্ট</button>
+              <button onclick="Services.downloadText('complaint.txt', document.getElementById('compDraftText').value)" data-i18n="btnDownload" class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold">ডাউনলোড</button>
+              <button onclick="Services.printText(document.getElementById('compDraftText').value)" data-i18n="btnPrint" class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold">প্রিন্ট</button>
             </div>
           </div>
         </div>
@@ -335,14 +335,14 @@
           </div>
 
           <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-card space-y-3">
-            <h3 class="font-bold text-base">💡 দ্রুত নাগরিক সহায়তা গাইড</h3>
+            <h3 data-i18n="helpdeskTitle" class="font-bold text-base">💡 দ্রুত নাগরিক সহায়তা গাইড</h3>
             <div class="flex flex-wrap gap-2">
-              <button onclick="Services.answerHelpdesk('birth')" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">জন্ম নিবন্ধন</button>
-              <button onclick="Services.answerHelpdesk('passport')" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">ই-পাসপোর্ট</button>
-              <button onclick="Services.answerHelpdesk('road')" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">রাস্তা ও ড্রেনেজ</button>
-              <button onclick="Services.answerHelpdesk('docs')" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">প্রয়োজনীয় কাগজপত্র</button>
+              <button onclick="Services.answerHelpdesk('birth')" data-i18n="helpBirth" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">জন্ম নিবন্ধন</button>
+              <button onclick="Services.answerHelpdesk('passport')" data-i18n="helpPassport" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">ই-পাসপোর্ট</button>
+              <button onclick="Services.answerHelpdesk('road')" data-i18n="helpRoad" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">রাস্তা ও ড্রেনেজ</button>
+              <button onclick="Services.answerHelpdesk('docs')" data-i18n="helpDocs" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold hover:bg-emerald-50">প্রয়োজনীয় কাগজপত্র</button>
             </div>
-            <p id="helpdeskOutput" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-950 p-3.5 rounded-xl border border-slate-200/80 dark:border-slate-800">উপরের যেকোনো বিষয়ে ক্লিক করে তাৎক্ষণিক নির্দেশনা দেখুন।</p>
+            <p id="helpdeskOutput" data-i18n="helpDefault" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-950 p-3.5 rounded-xl border border-slate-200/80 dark:border-slate-800">উপরের যেকোনো বিষয়ে ক্লিক করে তাৎক্ষণিক নির্দেশনা দেখুন।</p>
           </div>
         </div>
       </div>
